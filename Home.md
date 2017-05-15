@@ -12,7 +12,7 @@ The easiest method to install this extension is to create a directory if it does
 
 Then clone the plugin into that directory
 
-    git clone https://github.com/wesleywmd/Invent.git ~/.nn98-magerun/modules/invent
+    git clone https://github.com/wesleywmd/Invent.git ~/.n98-magerun/modules/invent
 
 For more in depth installation instruction and other method see the n98-magrun documentation for modules [here](https://github.com/netz98/n98-magerun/wiki/Modules).
 
